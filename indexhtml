@@ -498,11 +498,11 @@
                 "Cada gran meta comienza con un paso firme: confía en tu esfuerzo, nunca dejes de mejorar y recuerda que siempre hay una solución para seguir adelante."
             </blockquote>
 
-            <a href="https://wa.me/51920586030?text=Hola%20M%C3%ADa%20Store,%20me%20gustar%C3%ADa%20ponerme%20en%20contacto" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <a href="https://wa.me/51961587955?text=Hola%20M%C3%ADa%20Store,%20me%20gustar%C3%ADa%20ponerme%20en%20contacto" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
                 <svg width="22" height="22" fill="currentColor" aria-hidden="true">
                     <use href="#icon-whatsapp"></use>
                 </svg>
-                Contactar por WhatsApp (+51 920 586 030)
+                Contactar por WhatsApp (+51 961 587 955)
             </a>
 
             <p class="copyright">© 2026 Mía Store. Todos los derechos reservados.</p>
@@ -510,7 +510,7 @@
     </footer>
 
     <!-- Botón flotante de WhatsApp -->
-    <a href="https://wa.me/51900000000?text=Hola%20M%C3%ADa%20Store,%20vengo%20desde%20la%20p%C3%A1gina%20web" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Mía Store">
+    <a href="https://wa.me/51961587955?text=Hola%20M%C3%ADa%20Store,%20vengo%20desde%20la%20p%C3%A1gina%20web" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Mía Store">
         <svg width="30" height="30" fill="currentColor" aria-hidden="true">
             <use href="#icon-whatsapp"></use>
         </svg>
