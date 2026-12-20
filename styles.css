@@ -1065,4 +1065,4 @@ footer[id] {
     .footer {
         padding-bottom: calc(6.5rem + env(safe-area-inset-bottom));
     }
-}
+} 
